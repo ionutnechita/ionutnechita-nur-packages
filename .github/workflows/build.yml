@@ -61,7 +61,7 @@ jobs:
         sudo mkdir -p /nix
         sudo mount --bind /mnt/nix /nix
     - name: Install nix
-      uses: cachix/install-nix-action@v30
+      uses: cachix/install-nix-action@v32
       with:
         nix_path: "${{ matrix.nixPath }}"
         extra_nix_config: |
@@ -141,7 +141,7 @@ jobs:
         sudo mkdir -p /nix
         sudo mount --bind /mnt/nix /nix
     - name: Install nix
-      uses: cachix/install-nix-action@v30
+      uses: cachix/install-nix-action@v32
       with:
         nix_path: "${{ matrix.nixPath }}"
         extra_nix_config: |
